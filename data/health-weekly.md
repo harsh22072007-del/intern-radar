@@ -1,13 +1,13 @@
-# intern-radar weekly health — 2026-W48
+# intern-radar weekly health — 2026-W49
 
-Runs this week: 23
+Runs this week: 20
 
 | family | matched postings | unique finds (30 d) |
 |---|---|---|
 | ashby | 0 | 0 |
-| greenhouse | 57 | 3 |
+| greenhouse | 39 | 4 |
 | lever | 0 | 0 |
-| simplify | 46 | 2 |
+| simplify | 40 | 2 |
 | smartrecruiters | 0 | 0 |
 | speedyapply | 0 | 0 |
 | vanshb03 | 0 | 0 |
@@ -16,12 +16,13 @@ Runs this week: 23
 ## Head start over simplify (median hours, n ≥ 5)
 
 
-## Disabled boards (14)
+## Disabled boards (17)
 
 - ashby:atomicsemi
 - ashby:maximor
 - ashby:whatnot
 - greenhouse:amplitude
+- greenhouse:aperaaiinc
 - greenhouse:clickhouse
 - greenhouse:glossgenius
 - greenhouse:oldmissioncapital
@@ -29,6 +30,8 @@ Runs this week: 23
 - greenhouse:visiersolutionsinc
 - lever:cesiumastro
 - workday:comcast.wd5/comcast_careers
+- workday:globalhr.wd5/private_posting_no_tmp
+- workday:greenheckgroup.wd5/external
 - workday:liveramp.wd5/liverampcareers
 - workday:nxp.wd3/careers
 - workday:osv-cci.wd1/ccicareers
