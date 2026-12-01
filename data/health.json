@@ -9,12 +9,15 @@
   "R5|deep-crawl workday:tjx.wd1/tjx_external": {
    "opened_at": "2026-11-17T09:01:45+00:00"
   },
-  "R6|greenhouse:aperaaiinc": {
-   "opened_at": "2026-11-29T11:46:32+00:00"
+  "R5|deep-crawl workday:usaa.wd1/usaajobswd": {
+   "opened_at": "2026-12-01T20:49:25+00:00"
+  },
+  "R5|deep-crawl workday:verizon.wd12/verizon-careers": {
+   "opened_at": "2026-12-01T20:49:25+00:00"
   }
  },
  "last_health_ntfy_at": "2026-10-04T22:37:05+00:00",
- "last_run_at": "2026-12-01T03:01:35+00:00",
+ "last_run_at": "2026-12-01T20:49:25+00:00",
  "runner": "actions",
  "runs": [
   {
@@ -23830,6 +23833,87 @@
    },
    "runner": "actions",
    "seconds": 132.2
+  },
+  {
+   "at": "2026-12-01T20:49:25+00:00",
+   "boards_polled": 643,
+   "boards_skipped_budget": 0,
+   "families": {
+    "ashby": {
+     "errors": 0,
+     "jobs": 101,
+     "matches": 0,
+     "newest": "2026-12-01",
+     "ok": 101,
+     "postings": 6787,
+     "seconds": 9.63
+    },
+    "greenhouse": {
+     "errors": 1,
+     "jobs": 172,
+     "matches": 1,
+     "newest": "2026-12-01",
+     "ok": 171,
+     "postings": 23984,
+     "seconds": 18.59
+    },
+    "lever": {
+     "errors": 0,
+     "jobs": 23,
+     "matches": 0,
+     "newest": "2026-12-01",
+     "ok": 23,
+     "postings": 1675,
+     "seconds": 18.61
+    },
+    "simplify": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 2,
+     "newest": "2026-12-01",
+     "ok": 1,
+     "postings": 5103,
+     "seconds": 0.26
+    },
+    "smartrecruiters": {
+     "errors": 0,
+     "jobs": 15,
+     "matches": 0,
+     "newest": "2026-12-01",
+     "ok": 15,
+     "postings": 1117,
+     "seconds": 5.98
+    },
+    "speedyapply": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 0,
+     "newest": "2026-11-30",
+     "ok": 1,
+     "postings": 817,
+     "seconds": 0.19
+    },
+    "vanshb03": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 0,
+     "newest": "2026-12-01",
+     "ok": 1,
+     "postings": 2424,
+     "seconds": 0.09
+    },
+    "workday": {
+     "errors": 0,
+     "jobs": 332,
+     "matches": 0,
+     "newest": "2026-12-01",
+     "ok": 332,
+     "postings": 19937,
+     "seconds": 802.32
+    }
+   },
+   "runner": "actions",
+   "seconds": 125.9
   }
  ],
  "version": 1,
