@@ -3,8 +3,65 @@
   "R5|deep-crawl workday:globalhr.wd5/private_posting_no_tmp": {
    "opened_at": "2026-11-25T10:21:59+00:00"
   },
+  "R5|deep-crawl workday:invesco.wd1/ivz": {
+   "opened_at": "2026-12-02T16:42:19+00:00"
+  },
+  "R5|deep-crawl workday:jci.wd5/jci": {
+   "opened_at": "2026-12-02T16:42:19+00:00"
+  },
+  "R5|deep-crawl workday:jj.wd5/jj": {
+   "opened_at": "2026-12-02T16:42:19+00:00"
+  },
+  "R5|deep-crawl workday:kla.wd1/ur": {
+   "opened_at": "2026-12-02T16:42:19+00:00"
+  },
+  "R5|deep-crawl workday:labcorp.wd1/external": {
+   "opened_at": "2026-12-02T16:42:19+00:00"
+  },
+  "R5|deep-crawl workday:lowes.wd5/lws_external_cs": {
+   "opened_at": "2026-12-02T16:42:19+00:00"
+  },
+  "R5|deep-crawl workday:micron.wd1/external": {
+   "opened_at": "2026-12-02T16:42:19+00:00"
+  },
+  "R5|deep-crawl workday:moog.wd5/moog_external_career_site": {
+   "opened_at": "2026-12-02T16:42:19+00:00"
+  },
+  "R5|deep-crawl workday:msd.wd5/searchjobs": {
+   "opened_at": "2026-12-02T16:42:19+00:00"
+  },
+  "R5|deep-crawl workday:ngc.wd1/northrop_grumman_external_site": {
+   "opened_at": "2026-12-02T16:42:19+00:00"
+  },
+  "R5|deep-crawl workday:nidec.wd1/nidec": {
+   "opened_at": "2026-12-02T16:42:19+00:00"
+  },
+  "R5|deep-crawl workday:nike.wd1/nke": {
+   "opened_at": "2026-12-02T16:42:19+00:00"
+  },
+  "R5|deep-crawl workday:pae.wd1/amentum_careers": {
+   "opened_at": "2026-12-02T16:42:19+00:00"
+  },
   "R5|deep-crawl workday:pwc.wd3/us_entry_level_careers": {
    "opened_at": "2026-11-29T20:22:43+00:00"
+  },
+  "R5|deep-crawl workday:rbc.wd3/rbcglobal1": {
+   "opened_at": "2026-12-02T16:42:19+00:00"
+  },
+  "R5|deep-crawl workday:regeneron.wd1/careers": {
+   "opened_at": "2026-12-02T16:42:19+00:00"
+  },
+  "R5|deep-crawl workday:ryancompanies.wd5/ryancompanies": {
+   "opened_at": "2026-12-02T16:42:19+00:00"
+  },
+  "R5|deep-crawl workday:saabusa.wd1/saab_careers": {
+   "opened_at": "2026-12-02T16:42:19+00:00"
+  },
+  "R5|deep-crawl workday:snc.wd1/snc_external_career_site": {
+   "opened_at": "2026-12-02T16:42:19+00:00"
+  },
+  "R5|deep-crawl workday:tencent.wd1/tencent_careers": {
+   "opened_at": "2026-12-02T16:42:19+00:00"
   },
   "R5|deep-crawl workday:tjx.wd1/tjx_external": {
    "opened_at": "2026-11-17T09:01:45+00:00"
@@ -17,7 +74,7 @@
   }
  },
  "last_health_ntfy_at": "2026-10-04T22:37:05+00:00",
- "last_run_at": "2026-12-01T20:49:25+00:00",
+ "last_run_at": "2026-12-02T16:42:19+00:00",
  "runner": "actions",
  "runs": [
   {
@@ -23914,6 +23971,87 @@
    },
    "runner": "actions",
    "seconds": 125.9
+  },
+  {
+   "at": "2026-12-02T16:42:19+00:00",
+   "boards_polled": 603,
+   "boards_skipped_budget": 0,
+   "families": {
+    "ashby": {
+     "errors": 0,
+     "jobs": 88,
+     "matches": 0,
+     "newest": "2026-12-02",
+     "ok": 88,
+     "postings": 5284,
+     "seconds": 10.01
+    },
+    "greenhouse": {
+     "errors": 1,
+     "jobs": 162,
+     "matches": 1,
+     "newest": "2026-12-02",
+     "ok": 161,
+     "postings": 21764,
+     "seconds": 12.84
+    },
+    "lever": {
+     "errors": 0,
+     "jobs": 23,
+     "matches": 0,
+     "newest": "2026-12-02",
+     "ok": 23,
+     "postings": 1661,
+     "seconds": 71.73
+    },
+    "simplify": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 2,
+     "newest": "2026-12-02",
+     "ok": 1,
+     "postings": 5159,
+     "seconds": 0.46
+    },
+    "smartrecruiters": {
+     "errors": 0,
+     "jobs": 13,
+     "matches": 0,
+     "newest": "2026-12-02",
+     "ok": 13,
+     "postings": 1109,
+     "seconds": 5.73
+    },
+    "speedyapply": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 0,
+     "newest": "2026-12-02",
+     "ok": 1,
+     "postings": 804,
+     "seconds": 0.36
+    },
+    "vanshb03": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 0,
+     "newest": "2026-12-02",
+     "ok": 1,
+     "postings": 2497,
+     "seconds": 0.12
+    },
+    "workday": {
+     "errors": 279,
+     "jobs": 317,
+     "matches": 0,
+     "newest": "2026-12-02",
+     "ok": 38,
+     "postings": 954,
+     "seconds": 2097.36
+    }
+   },
+   "runner": "actions",
+   "seconds": 306.7
   }
  ],
  "version": 1,
