@@ -21,9 +21,6 @@
   "R5|deep-crawl workday:cox.wd1/cox_external_career_site_1": {
    "opened_at": "2026-12-03T18:43:47+00:00"
   },
-  "R5|deep-crawl workday:disney.wd5/disneycareerdc": {
-   "opened_at": "2026-12-03T18:43:47+00:00"
-  },
   "R5|deep-crawl workday:dowjones.wd1/dow_jones_career": {
    "opened_at": "2026-12-03T18:43:47+00:00"
   },
@@ -131,7 +128,7 @@
   }
  },
  "last_health_ntfy_at": "2026-10-04T22:37:05+00:00",
- "last_run_at": "2026-12-05T10:29:53+00:00",
+ "last_run_at": "2026-12-05T18:53:39+00:00",
  "runner": "actions",
  "runs": [
   {
@@ -24514,6 +24511,87 @@
    },
    "runner": "actions",
    "seconds": 281.5
+  },
+  {
+   "at": "2026-12-05T18:53:39+00:00",
+   "boards_polled": 644,
+   "boards_skipped_budget": 0,
+   "families": {
+    "ashby": {
+     "errors": 0,
+     "jobs": 102,
+     "matches": 0,
+     "newest": "2026-12-05",
+     "ok": 102,
+     "postings": 6799,
+     "seconds": 5.88
+    },
+    "greenhouse": {
+     "errors": 1,
+     "jobs": 173,
+     "matches": 1,
+     "newest": "2026-12-05",
+     "ok": 172,
+     "postings": 23967,
+     "seconds": 10.14
+    },
+    "lever": {
+     "errors": 0,
+     "jobs": 23,
+     "matches": 0,
+     "newest": "2026-12-05",
+     "ok": 23,
+     "postings": 1661,
+     "seconds": 27.38
+    },
+    "simplify": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 2,
+     "newest": "2026-12-05",
+     "ok": 1,
+     "postings": 5079,
+     "seconds": 0.34
+    },
+    "smartrecruiters": {
+     "errors": 0,
+     "jobs": 15,
+     "matches": 0,
+     "newest": "2026-12-05",
+     "ok": 15,
+     "postings": 1028,
+     "seconds": 4.1
+    },
+    "speedyapply": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 0,
+     "newest": "2026-12-05",
+     "ok": 1,
+     "postings": 775,
+     "seconds": 0.05
+    },
+    "vanshb03": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 0,
+     "newest": "2026-12-05",
+     "ok": 1,
+     "postings": 2597,
+     "seconds": 0.13
+    },
+    "workday": {
+     "errors": 271,
+     "jobs": 331,
+     "matches": 0,
+     "newest": "2026-12-05",
+     "ok": 60,
+     "postings": 1911,
+     "seconds": 2040.24
+    }
+   },
+   "runner": "actions",
+   "seconds": 279.9
   }
  ],
  "version": 1,
