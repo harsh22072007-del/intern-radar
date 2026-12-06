@@ -125,10 +125,13 @@
   },
   "R5|deep-crawl workday:verizon.wd12/verizon-careers": {
    "opened_at": "2026-12-01T20:49:25+00:00"
+  },
+  "R6|greenhouse:xai": {
+   "opened_at": "2026-12-06T00:53:03+00:00"
   }
  },
  "last_health_ntfy_at": "2026-10-04T22:37:05+00:00",
- "last_run_at": "2026-12-05T18:53:39+00:00",
+ "last_run_at": "2026-12-06T00:53:03+00:00",
  "runner": "actions",
  "runs": [
   {
@@ -24592,6 +24595,87 @@
    },
    "runner": "actions",
    "seconds": 279.9
+  },
+  {
+   "at": "2026-12-06T00:53:03+00:00",
+   "boards_polled": 592,
+   "boards_skipped_budget": 0,
+   "families": {
+    "ashby": {
+     "errors": 0,
+     "jobs": 86,
+     "matches": 0,
+     "newest": "2026-12-05",
+     "ok": 86,
+     "postings": 5054,
+     "seconds": 3.19
+    },
+    "greenhouse": {
+     "errors": 1,
+     "jobs": 159,
+     "matches": 1,
+     "newest": "2026-12-05",
+     "ok": 158,
+     "postings": 21617,
+     "seconds": 7.79
+    },
+    "lever": {
+     "errors": 0,
+     "jobs": 20,
+     "matches": 0,
+     "newest": "2026-12-05",
+     "ok": 20,
+     "postings": 1593,
+     "seconds": 52.14
+    },
+    "simplify": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 2,
+     "newest": "2026-12-05",
+     "ok": 1,
+     "postings": 5075,
+     "seconds": 0.34
+    },
+    "smartrecruiters": {
+     "errors": 0,
+     "jobs": 13,
+     "matches": 0,
+     "newest": "2026-12-05",
+     "ok": 13,
+     "postings": 1030,
+     "seconds": 3.37
+    },
+    "speedyapply": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 0,
+     "newest": "2026-12-06",
+     "ok": 1,
+     "postings": 765,
+     "seconds": 0.07
+    },
+    "vanshb03": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 0,
+     "newest": "2026-12-05",
+     "ok": 1,
+     "postings": 2599,
+     "seconds": 0.09
+    },
+    "workday": {
+     "errors": 277,
+     "jobs": 314,
+     "matches": 0,
+     "newest": "2026-12-06",
+     "ok": 37,
+     "postings": 1171,
+     "seconds": 1999.55
+    }
+   },
+   "runner": "actions",
+   "seconds": 284.9
   }
  ],
  "version": 1,
