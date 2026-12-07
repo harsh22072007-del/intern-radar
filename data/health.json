@@ -297,6 +297,12 @@
   "R6|workday:hitachi.wd1/hitachi": {
    "opened_at": "2026-12-06T17:46:39+00:00"
   },
+  "R6|workday:hl.wd1/campus": {
+   "opened_at": "2026-12-07T21:42:54+00:00"
+  },
+  "R6|workday:hyperiongrp.wd3/hyperion_external": {
+   "opened_at": "2026-12-07T21:42:54+00:00"
+  },
   "R6|workday:hyvee.wd1/hyveecareers": {
    "opened_at": "2026-12-06T17:46:39+00:00"
   },
@@ -414,6 +420,9 @@
   "R6|workday:philips.wd3/jobs-and-careers": {
    "opened_at": "2026-12-06T17:46:39+00:00"
   },
+  "R6|workday:poet.wd1/poet": {
+   "opened_at": "2026-12-07T21:42:54+00:00"
+  },
   "R6|workday:premierinc.wd1/external_professional": {
    "opened_at": "2026-12-07T07:51:37+00:00"
   },
@@ -530,7 +539,7 @@
   }
  },
  "last_health_ntfy_at": "2026-10-04T22:37:05+00:00",
- "last_run_at": "2026-12-07T07:51:37+00:00",
+ "last_run_at": "2026-12-07T21:42:54+00:00",
  "runner": "actions",
  "runs": [
   {
@@ -25399,6 +25408,87 @@
    },
    "runner": "actions",
    "seconds": 169.3
+  },
+  {
+   "at": "2026-12-07T21:42:54+00:00",
+   "boards_polled": 466,
+   "boards_skipped_budget": 0,
+   "families": {
+    "ashby": {
+     "errors": 0,
+     "jobs": 87,
+     "matches": 0,
+     "newest": "2026-12-07",
+     "ok": 87,
+     "postings": 5193,
+     "seconds": 13.06
+    },
+    "greenhouse": {
+     "errors": 0,
+     "jobs": 160,
+     "matches": 1,
+     "newest": "2026-12-07",
+     "ok": 160,
+     "postings": 21647,
+     "seconds": 18.78
+    },
+    "lever": {
+     "errors": 0,
+     "jobs": 23,
+     "matches": 0,
+     "newest": "2026-12-07",
+     "ok": 23,
+     "postings": 1654,
+     "seconds": 28.23
+    },
+    "simplify": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 2,
+     "newest": "2026-12-07",
+     "ok": 1,
+     "postings": 5036,
+     "seconds": 0.35
+    },
+    "smartrecruiters": {
+     "errors": 0,
+     "jobs": 13,
+     "matches": 0,
+     "newest": "2026-12-07",
+     "ok": 13,
+     "postings": 1031,
+     "seconds": 5.19
+    },
+    "speedyapply": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 0,
+     "newest": "2026-12-07",
+     "ok": 1,
+     "postings": 763,
+     "seconds": 0.18
+    },
+    "vanshb03": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 0,
+     "newest": "2026-12-07",
+     "ok": 1,
+     "postings": 2616,
+     "seconds": 0.19
+    },
+    "workday": {
+     "errors": 140,
+     "jobs": 183,
+     "matches": 0,
+     "newest": "2026-12-07",
+     "ok": 43,
+     "postings": 2277,
+     "seconds": 1081.3
+    }
+   },
+   "runner": "actions",
+   "seconds": 166.8
   }
  ],
  "version": 1,
