@@ -21,6 +21,9 @@
   "R5|deep-crawl workday:cox.wd1/cox_external_career_site_1": {
    "opened_at": "2026-12-03T18:43:47+00:00"
   },
+  "R5|deep-crawl workday:disney.wd5/disneycareerdc": {
+   "opened_at": "2026-12-07T07:51:37+00:00"
+  },
   "R5|deep-crawl workday:dowjones.wd1/dow_jones_career": {
    "opened_at": "2026-12-03T18:43:47+00:00"
   },
@@ -125,6 +128,9 @@
   },
   "R6|workday:abb.wd3/external_career_page": {
    "opened_at": "2026-12-06T17:46:39+00:00"
+  },
+  "R6|workday:ameren.wd1/external": {
+   "opened_at": "2026-12-07T07:51:37+00:00"
   },
   "R6|workday:aspentech.wd5/aspentech": {
    "opened_at": "2026-12-06T17:46:39+00:00"
@@ -279,6 +285,9 @@
   "R6|workday:guardianlife.wd5/guardian-life-careers": {
    "opened_at": "2026-12-06T17:46:39+00:00"
   },
+  "R6|workday:haier.wd3/ge_appliances": {
+   "opened_at": "2026-12-07T07:51:37+00:00"
+  },
   "R6|workday:hcmportal.wd5/search": {
    "opened_at": "2026-12-06T17:46:39+00:00"
   },
@@ -293,6 +302,12 @@
   },
   "R6|workday:iberdrola.wd3/iberdrola": {
    "opened_at": "2026-12-06T17:46:39+00:00"
+  },
+  "R6|workday:igsenergy.wd1/igs": {
+   "opened_at": "2026-12-07T07:51:37+00:00"
+  },
+  "R6|workday:invesco.wd1/ivzearlycareers": {
+   "opened_at": "2026-12-07T07:51:37+00:00"
   },
   "R6|workday:itron.wd5/itron": {
    "opened_at": "2026-12-06T17:46:39+00:00"
@@ -399,6 +414,9 @@
   "R6|workday:philips.wd3/jobs-and-careers": {
    "opened_at": "2026-12-06T17:46:39+00:00"
   },
+  "R6|workday:premierinc.wd1/external_professional": {
+   "opened_at": "2026-12-07T07:51:37+00:00"
+  },
   "R6|workday:psu.wd1/psu_staff": {
    "opened_at": "2026-12-06T17:46:39+00:00"
   },
@@ -429,11 +447,20 @@
   "R6|workday:simon.wd1/simon": {
    "opened_at": "2026-12-06T17:46:39+00:00"
   },
+  "R6|workday:slihrms.wd3/careers": {
+   "opened_at": "2026-12-07T07:51:37+00:00"
+  },
+  "R6|workday:smithnephew.wd5/external": {
+   "opened_at": "2026-12-07T07:51:37+00:00"
+  },
   "R6|workday:snc.wd1/snc_external_career_site": {
    "opened_at": "2026-12-06T17:46:39+00:00"
   },
   "R6|workday:southstatebank.wd5/external": {
    "opened_at": "2026-12-07T00:04:26+00:00"
+  },
+  "R6|workday:spgi.wd5/kensho_careers": {
+   "opened_at": "2026-12-07T07:51:37+00:00"
   },
   "R6|workday:swbc.wd1/swbccareers": {
    "opened_at": "2026-12-06T17:46:39+00:00"
@@ -492,6 +519,9 @@
   "R6|workday:vermeer.wd5/externalcareersite": {
    "opened_at": "2026-12-06T17:46:39+00:00"
   },
+  "R6|workday:viavisolutions.wd1/careers": {
+   "opened_at": "2026-12-07T07:51:37+00:00"
+  },
   "R6|workday:wattswater.wd5/intern-external": {
    "opened_at": "2026-12-06T17:46:39+00:00"
   },
@@ -500,7 +530,7 @@
   }
  },
  "last_health_ntfy_at": "2026-10-04T22:37:05+00:00",
- "last_run_at": "2026-12-07T00:04:26+00:00",
+ "last_run_at": "2026-12-07T07:51:37+00:00",
  "runner": "actions",
  "runs": [
   {
@@ -25288,6 +25318,87 @@
    },
    "runner": "actions",
    "seconds": 176.0
+  },
+  {
+   "at": "2026-12-07T07:51:37+00:00",
+   "boards_polled": 476,
+   "boards_skipped_budget": 0,
+   "families": {
+    "ashby": {
+     "errors": 0,
+     "jobs": 87,
+     "matches": 0,
+     "newest": "2026-12-07",
+     "ok": 87,
+     "postings": 5247,
+     "seconds": 7.07
+    },
+    "greenhouse": {
+     "errors": 0,
+     "jobs": 160,
+     "matches": 1,
+     "newest": "2026-12-07",
+     "ok": 160,
+     "postings": 21659,
+     "seconds": 14.03
+    },
+    "lever": {
+     "errors": 0,
+     "jobs": 23,
+     "matches": 0,
+     "newest": "2026-12-05",
+     "ok": 23,
+     "postings": 1659,
+     "seconds": 12.1
+    },
+    "simplify": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 2,
+     "newest": "2026-12-06",
+     "ok": 1,
+     "postings": 5116,
+     "seconds": 0.31
+    },
+    "smartrecruiters": {
+     "errors": 0,
+     "jobs": 13,
+     "matches": 0,
+     "newest": "2026-12-07",
+     "ok": 13,
+     "postings": 1032,
+     "seconds": 4.9
+    },
+    "speedyapply": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 0,
+     "newest": "2026-12-07",
+     "ok": 1,
+     "postings": 763,
+     "seconds": 0.27
+    },
+    "vanshb03": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 0,
+     "newest": "2026-12-07",
+     "ok": 1,
+     "postings": 2623,
+     "seconds": 0.15
+    },
+    "workday": {
+     "errors": 144,
+     "jobs": 193,
+     "matches": 0,
+     "newest": "2026-12-07",
+     "ok": 49,
+     "postings": 1457,
+     "seconds": 1167.06
+    }
+   },
+   "runner": "actions",
+   "seconds": 169.3
   }
  ],
  "version": 1,
