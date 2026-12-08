@@ -105,9 +105,6 @@
   "R5|deep-crawl workday:regeneron.wd1/careers": {
    "opened_at": "2026-12-02T16:42:19+00:00"
   },
-  "R5|deep-crawl workday:ryancompanies.wd5/ryancompanies": {
-   "opened_at": "2026-12-02T16:42:19+00:00"
-  },
   "R5|deep-crawl workday:saabusa.wd1/saab_careers": {
    "opened_at": "2026-12-02T16:42:19+00:00"
   },
@@ -126,179 +123,20 @@
   "R5|deep-crawl workday:usaa.wd1/usaajobswd": {
    "opened_at": "2026-12-01T20:49:25+00:00"
   },
-  "R6|workday:abb.wd3/external_career_page": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
   "R6|workday:ameren.wd1/external": {
    "opened_at": "2026-12-07T07:51:37+00:00"
-  },
-  "R6|workday:aspentech.wd5/aspentech": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:assurant.wd1/assurant_careers": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:autostore.wd3/autostore": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:avav.wd1/avav": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:bah.wd1/bah_jobs": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
   },
   "R6|workday:bah.wd1/confidential": {
    "opened_at": "2026-12-07T00:04:26+00:00"
   },
-  "R6|workday:baird.wd1/careers": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:barclays.wd3/external_career_site_barclays": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:barr.wd1/barrcareers": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:basspro.wd1/careers": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:blackrock.wd1/blackrock_professional": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:bmo.wd3/campus": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:bmo.wd3/external": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:bmo.wd3/privileged": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:bpinternational.wd3/bpprivateexternalcareerssite": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:caci.wd1/external": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:cadence.wd1/external_careers": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:cae.wd3/career": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:cai.wd5/computer_aid": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:campbellsoup.wd5/externalcareers_globalsite": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:capgroup.wd1/capitalgroupcareers": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:cardinalhealth.wd1/ext": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:centene.wd5/centene_external": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:chartermfg.wd5/charter_careers": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:chrobinson.wd5/chrobinson": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:cibc.wd3/search": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:clearwateranalytics.wd1/clearwater_analytics_careers": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:cmegroup.wd1/cme_careers": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
   "R6|workday:cna.wd1/cna_careers": {
    "opened_at": "2026-12-07T00:04:26+00:00"
-  },
-  "R6|workday:cox.wd1/cox_external_career_site_1": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:dowjones.wd1/dow_jones_career": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:draftkings.wd1/campus_career_portal": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:draper.wd5/draper_careers": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:ecolab.wd1/ecolab_external": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:emcins.wd5/emc_careers": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:ercot.wd1/ercot_careers": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:fifththird.wd5/53careers": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:fis.wd5/searchjobs": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:flextronics.wd1/careers": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:flir.wd1/flircareers": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:fmr.wd1/fidelitycareers": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:freddiemac.wd5/external": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:gaig.wd1/gaig_external": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:gartner.wd5/ext": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:geaerospace.wd5/ge_externalsite": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:gehc.wd5/gehc_externalsite": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:generalmotors.wd5/careers_gm": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:gevernova.wd5/only_confidential_executive_recruiting": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:gevernova.wd5/vernova_externalsite": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
   },
   "R6|workday:gfs.wd5/usjobs-gen-gfs": {
    "opened_at": "2026-12-08T07:32:53+00:00"
   },
-  "R6|workday:globalhr.wd5/rec_rtx_ext_gateway": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:guardianlife.wd5/guardian-life-careers": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
   "R6|workday:haier.wd3/ge_appliances": {
    "opened_at": "2026-12-07T07:51:37+00:00"
-  },
-  "R6|workday:hcmportal.wd5/search": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:hcsc.wd1/hcsc_external": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:hitachi.wd1/hitachi": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
   },
   "R6|workday:hl.wd1/campus": {
    "opened_at": "2026-12-07T21:42:54+00:00"
@@ -309,14 +147,11 @@
   "R6|workday:homedepot.wd5/careerdepot": {
    "opened_at": "2026-12-08T07:32:53+00:00"
   },
+  "R6|workday:hp.wd5/externalcareersite": {
+   "opened_at": "2026-12-08T19:43:00+00:00"
+  },
   "R6|workday:hyperiongrp.wd3/hyperion_external": {
    "opened_at": "2026-12-07T21:42:54+00:00"
-  },
-  "R6|workday:hyvee.wd1/hyveecareers": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:iberdrola.wd3/iberdrola": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
   },
   "R6|workday:igsenergy.wd1/igs": {
    "opened_at": "2026-12-07T07:51:37+00:00"
@@ -324,113 +159,23 @@
   "R6|workday:invesco.wd1/ivzearlycareers": {
    "opened_at": "2026-12-07T07:51:37+00:00"
   },
-  "R6|workday:itron.wd5/itron": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:jabil.wd5/jabil_careers": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:jj.wd5/jj": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
   "R6|workday:kbr.wd5/kbr_careers": {
    "opened_at": "2026-12-08T07:32:53+00:00"
-  },
-  "R6|workday:labcorp.wd1/external": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:landolakes.wd1/landolakes": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
   },
   "R6|workday:lowes.wd5/lws_external_cs": {
    "opened_at": "2026-12-07T00:04:26+00:00"
   },
-  "R6|workday:lplfinancial.wd1/university": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:lthc.wd1/excellusbcbscareers": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:lthc.wd1/univerahealthcarecareers": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:manulife.wd3/mfcjh_jobs": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:marvell.wd1/marvellcareers": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:marvell.wd1/marvellcareers2": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:mckesson.wd3/external_careers": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:medtronic.wd1/medtroniccareers": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:medtronic.wd1/redeploymentmedtroniccareers": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:mfs.wd1/mfs-careers": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
   "R6|workday:micron.wd1/external": {
    "opened_at": "2026-12-07T00:04:26+00:00"
   },
-  "R6|workday:momentive.wd1/mc": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
+  "R6|workday:modernatx.wd1/m_tx": {
+   "opened_at": "2026-12-08T19:43:00+00:00"
   },
-  "R6|workday:moog.wd5/moog_external_career_site": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:msd.wd5/searchjobs": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:nebraskablue.wd1/bcbsne": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:nelnet.wd1/mynelnet": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:newrez.wd1/nrz": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:ngc.wd1/northrop_grumman_external_site": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:nidec.wd1/nidec": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:nike.wd1/nke": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:nisource.wd1/nisource": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:njm.wd1/njm": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:ntrs.wd1/northerntrust": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:ntst.wd1/careers": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:onehealthineers.wd3/shsjb": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
+  "R6|workday:nasdaq.wd1/global_external_site": {
+   "opened_at": "2026-12-08T19:43:00+00:00"
   },
   "R6|workday:pacificlife.wd1/pacificlifecareers": {
    "opened_at": "2026-12-07T00:04:26+00:00"
-  },
-  "R6|workday:pae.wd1/amentum_careers": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:paloaltonetworks.wd5/panwexternalcareers": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:philips.wd3/jobs-and-careers": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
   },
   "R6|workday:poet.wd1/poet": {
    "opened_at": "2026-12-07T21:42:54+00:00"
@@ -438,44 +183,11 @@
   "R6|workday:premierinc.wd1/external_professional": {
    "opened_at": "2026-12-07T07:51:37+00:00"
   },
-  "R6|workday:psu.wd1/psu_staff": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:rbc.wd3/rbcglobal1": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:regeneron.wd1/careers": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:relx.wd3/lexisnexislegal": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:roberthalf.wd1/protivitina": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:rsm.wd1/rsmcareers": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:saabusa.wd1/saab_careers": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:sbdinc.wd1/stanley_black_decker_career_site": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:selinc.wd1/sel": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:simon.wd1/simon": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
   "R6|workday:slihrms.wd3/careers": {
    "opened_at": "2026-12-07T07:51:37+00:00"
   },
   "R6|workday:smithnephew.wd5/external": {
    "opened_at": "2026-12-07T07:51:37+00:00"
-  },
-  "R6|workday:snc.wd1/snc_external_career_site": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
   },
   "R6|workday:southstatebank.wd5/external": {
    "opened_at": "2026-12-07T00:04:26+00:00"
@@ -486,78 +198,21 @@
   "R6|workday:spgi.wd5/kensho_careers": {
    "opened_at": "2026-12-07T07:51:37+00:00"
   },
-  "R6|workday:swbc.wd1/swbccareers": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:target.wd5/targetcareers": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:tcenergy.wd3/career_site_tc": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:td.wd3/td_bank_careers": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:tel.wd3/tel-careers": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:tencent.wd1/tencent_careers": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:thales.wd3/careers": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:theocc.wd5/careers": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:thomsonreuters.wd5/external_career_site": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:thrivent.wd5/external": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:tihinsurance.wd1/crc_careers": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:travelers.wd5/external": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:trimble.wd1/trimblecareers": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:trwd.wd1/trwdcareers": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:uline.wd1/uline_careers": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:usaa.wd1/usaajobswd": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:usbank.wd1/us_bank_careers": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
   "R6|workday:usfoods.wd1/usfoodscareersexternal": {
    "opened_at": "2026-12-07T00:04:26+00:00"
   },
-  "R6|workday:vermeer.wd5/externalcareersite": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
+  "R6|workday:vanguard.wd5/vanguard_external": {
+   "opened_at": "2026-12-08T19:43:00+00:00"
   },
   "R6|workday:viavisolutions.wd1/careers": {
    "opened_at": "2026-12-07T07:51:37+00:00"
-  },
-  "R6|workday:wattswater.wd5/intern-external": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
-  },
-  "R6|workday:wexinc.wd5/wexinc": {
-   "opened_at": "2026-12-06T17:46:39+00:00"
   },
   "R6|workday:woodward.wd5/woodward": {
    "opened_at": "2026-12-08T07:32:53+00:00"
   }
  },
  "last_health_ntfy_at": "2026-10-04T22:37:05+00:00",
- "last_run_at": "2026-12-08T07:32:53+00:00",
+ "last_run_at": "2026-12-08T19:43:00+00:00",
  "runner": "actions",
  "runs": [
   {
@@ -25588,6 +25243,87 @@
    },
    "runner": "actions",
    "seconds": 156.4
+  },
+  {
+   "at": "2026-12-08T19:43:00+00:00",
+   "boards_polled": 458,
+   "boards_skipped_budget": 0,
+   "families": {
+    "ashby": {
+     "errors": 0,
+     "jobs": 87,
+     "matches": 0,
+     "newest": "2026-12-08",
+     "ok": 87,
+     "postings": 5198,
+     "seconds": 7.58
+    },
+    "greenhouse": {
+     "errors": 1,
+     "jobs": 160,
+     "matches": 1,
+     "newest": "2026-12-08",
+     "ok": 159,
+     "postings": 21576,
+     "seconds": 16.89
+    },
+    "lever": {
+     "errors": 0,
+     "jobs": 23,
+     "matches": 0,
+     "newest": "2026-12-08",
+     "ok": 23,
+     "postings": 1654,
+     "seconds": 14.13
+    },
+    "simplify": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 2,
+     "newest": "2026-12-08",
+     "ok": 1,
+     "postings": 5045,
+     "seconds": 0.31
+    },
+    "smartrecruiters": {
+     "errors": 0,
+     "jobs": 13,
+     "matches": 0,
+     "newest": "2026-12-08",
+     "ok": 13,
+     "postings": 1042,
+     "seconds": 5.08
+    },
+    "speedyapply": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 0,
+     "newest": "2026-12-08",
+     "ok": 1,
+     "postings": 763,
+     "seconds": 0.16
+    },
+    "vanshb03": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 0,
+     "newest": "2026-12-08",
+     "ok": 1,
+     "postings": 2623,
+     "seconds": 0.16
+    },
+    "workday": {
+     "errors": 144,
+     "jobs": 175,
+     "matches": 0,
+     "newest": "2026-12-08",
+     "ok": 31,
+     "postings": 1033,
+     "seconds": 1021.05
+    }
+   },
+   "runner": "actions",
+   "seconds": 150.0
   }
  ],
  "version": 1,
