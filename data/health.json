@@ -1,5 +1,8 @@
 {
  "alerts": {
+  "R1|workday": {
+   "opened_at": "2026-12-13T14:57:09+00:00"
+  },
   "R5|deep-crawl workday:barclays.wd3/external_career_site_barclays": {
    "opened_at": "2026-12-03T18:43:47+00:00"
   },
@@ -56,6 +59,9 @@
   },
   "R5|deep-crawl workday:hcsc.wd1/hcsc_external": {
    "opened_at": "2026-12-03T18:43:47+00:00"
+  },
+  "R5|deep-crawl workday:invesco.wd1/ivz": {
+   "opened_at": "2026-12-13T14:57:09+00:00"
   },
   "R5|deep-crawl workday:jci.wd5/jci": {
    "opened_at": "2026-12-02T16:42:19+00:00"
@@ -123,23 +129,20 @@
   "R5|deep-crawl workday:usaa.wd1/usaajobswd": {
    "opened_at": "2026-12-01T20:49:25+00:00"
   },
+  "R6|greenhouse:amca": {
+   "opened_at": "2026-12-13T14:57:09+00:00"
+  },
   "R6|workday:amat.wd1/external": {
    "opened_at": "2026-12-11T17:57:40+00:00"
   },
   "R6|workday:amgen.wd1/careers": {
    "opened_at": "2026-12-13T01:28:02+00:00"
   },
-  "R6|workday:atcllc.wd5/atcllc": {
-   "opened_at": "2026-12-11T01:54:42+00:00"
+  "R6|workday:archgroup.wd1/careers": {
+   "opened_at": "2026-12-13T14:57:09+00:00"
   },
   "R6|workday:axcelis.wd1/axcelis": {
    "opened_at": "2026-12-11T17:57:40+00:00"
-  },
-  "R6|workday:bcbsks.wd1/external": {
-   "opened_at": "2026-12-11T01:54:42+00:00"
-  },
-  "R6|workday:blueorigin.wd5/blueorigin": {
-   "opened_at": "2026-12-11T01:54:42+00:00"
   },
   "R6|workday:boeing.wd1/external_careers": {
    "opened_at": "2026-12-11T17:57:40+00:00"
@@ -150,14 +153,11 @@
   "R6|workday:burlington.wd5/burlingtoncareers": {
    "opened_at": "2026-12-11T17:57:40+00:00"
   },
-  "R6|workday:cboe.wd1/external_career_cboe": {
-   "opened_at": "2026-12-11T01:54:42+00:00"
-  },
-  "R6|workday:chamberlain.wd1/chamberlain_group": {
-   "opened_at": "2026-12-11T01:54:42+00:00"
-  },
   "R6|workday:churchdwight.wd1/chdcareers": {
    "opened_at": "2026-12-13T01:28:02+00:00"
+  },
+  "R6|workday:clarios.wd5/clarioscareers": {
+   "opened_at": "2026-12-13T14:57:09+00:00"
   },
   "R6|workday:commercebank.wd1/commercejobs": {
    "opened_at": "2026-12-11T17:57:40+00:00"
@@ -201,20 +201,17 @@
   "R6|workday:genpt.wd1/careers": {
    "opened_at": "2026-12-12T09:22:02+00:00"
   },
+  "R6|workday:globalfoundries.wd1/external": {
+   "opened_at": "2026-12-13T14:57:09+00:00"
+  },
   "R6|workday:hntb.wd5/hntb_university_careers": {
    "opened_at": "2026-12-11T17:57:40+00:00"
   },
   "R6|workday:humana.wd5/humana_external_career_site": {
    "opened_at": "2026-12-11T17:57:40+00:00"
   },
-  "R6|workday:iatinsurancegroup.wd1/iat": {
-   "opened_at": "2026-12-11T01:54:42+00:00"
-  },
   "R6|workday:icf.wd5/icfexternal_career_site": {
    "opened_at": "2026-12-11T17:57:40+00:00"
-  },
-  "R6|workday:inmar.wd1/inmarcareers": {
-   "opened_at": "2026-12-11T01:54:42+00:00"
   },
   "R6|workday:intel.wd1/external": {
    "opened_at": "2026-12-11T17:57:40+00:00"
@@ -230,12 +227,6 @@
   },
   "R6|workday:mastercard.wd1/corporatecareers": {
    "opened_at": "2026-12-11T17:57:40+00:00"
-  },
-  "R6|workday:medline.wd5/medline": {
-   "opened_at": "2026-12-11T01:54:42+00:00"
-  },
-  "R6|workday:mmc.wd1/mmc": {
-   "opened_at": "2026-12-11T01:54:42+00:00"
   },
   "R6|workday:mpc.wd1/mpccareers": {
    "opened_at": "2026-12-13T01:28:02+00:00"
@@ -264,6 +255,9 @@
   "R6|workday:q2ebanking.wd5/q2": {
    "opened_at": "2026-12-11T17:57:40+00:00"
   },
+  "R6|workday:qtsdatacenters.wd5/qts": {
+   "opened_at": "2026-12-13T14:57:09+00:00"
+  },
   "R6|workday:rb.wd5/frs": {
    "opened_at": "2026-12-13T01:28:02+00:00"
   },
@@ -273,14 +267,8 @@
   "R6|workday:redhat.wd5/jobs": {
    "opened_at": "2026-12-11T17:57:40+00:00"
   },
-  "R6|workday:repsol.wd3/repsol": {
-   "opened_at": "2026-12-11T01:54:42+00:00"
-  },
-  "R6|workday:rockwellautomation.wd1/external-rockwell-automation-early-careers": {
-   "opened_at": "2026-12-11T01:54:42+00:00"
-  },
-  "R6|workday:rockwellautomation.wd1/external_rockwell_automation": {
-   "opened_at": "2026-12-11T01:54:42+00:00"
+  "R6|workday:stryker.wd1/strykercareers": {
+   "opened_at": "2026-12-13T14:57:09+00:00"
   },
   "R6|workday:thehartford.wd5/careers_external": {
    "opened_at": "2026-12-13T01:28:02+00:00"
@@ -290,7 +278,7 @@
   }
  },
  "last_health_ntfy_at": "2026-10-04T22:37:05+00:00",
- "last_run_at": "2026-12-13T01:28:02+00:00",
+ "last_run_at": "2026-12-13T14:57:09+00:00",
  "runner": "actions",
  "runs": [
   {
@@ -25969,6 +25957,87 @@
    },
    "runner": "actions",
    "seconds": 101.7
+  },
+  {
+   "at": "2026-12-13T14:57:09+00:00",
+   "boards_polled": 426,
+   "boards_skipped_budget": 0,
+   "families": {
+    "ashby": {
+     "errors": 0,
+     "jobs": 102,
+     "matches": 0,
+     "newest": "2026-12-13",
+     "ok": 102,
+     "postings": 6667,
+     "seconds": 5.57
+    },
+    "greenhouse": {
+     "errors": 1,
+     "jobs": 172,
+     "matches": 1,
+     "newest": "2026-12-13",
+     "ok": 171,
+     "postings": 24126,
+     "seconds": 10.18
+    },
+    "lever": {
+     "errors": 0,
+     "jobs": 23,
+     "matches": 0,
+     "newest": "2026-12-11",
+     "ok": 23,
+     "postings": 1646,
+     "seconds": 17.59
+    },
+    "simplify": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 2,
+     "newest": "2026-12-12",
+     "ok": 1,
+     "postings": 5040,
+     "seconds": 0.29
+    },
+    "smartrecruiters": {
+     "errors": 0,
+     "jobs": 15,
+     "matches": 0,
+     "newest": "2026-12-12",
+     "ok": 15,
+     "postings": 1025,
+     "seconds": 54.64
+    },
+    "speedyapply": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 0,
+     "newest": "2026-12-13",
+     "ok": 1,
+     "postings": 753,
+     "seconds": 0.09
+    },
+    "vanshb03": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 0,
+     "newest": "2026-12-13",
+     "ok": 1,
+     "postings": 2724,
+     "seconds": 0.34
+    },
+    "workday": {
+     "errors": 69,
+     "jobs": 114,
+     "matches": 0,
+     "newest": "2026-12-13",
+     "ok": 45,
+     "postings": 2185,
+     "seconds": 585.58
+    }
+   },
+   "runner": "actions",
+   "seconds": 104.6
   }
  ],
  "version": 1,
