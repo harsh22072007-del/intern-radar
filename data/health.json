@@ -126,6 +126,9 @@
   "R6|workday:amat.wd1/external": {
    "opened_at": "2026-12-11T17:57:40+00:00"
   },
+  "R6|workday:amgen.wd1/careers": {
+   "opened_at": "2026-12-13T01:28:02+00:00"
+  },
   "R6|workday:atcllc.wd5/atcllc": {
    "opened_at": "2026-12-11T01:54:42+00:00"
   },
@@ -153,6 +156,9 @@
   "R6|workday:chamberlain.wd1/chamberlain_group": {
    "opened_at": "2026-12-11T01:54:42+00:00"
   },
+  "R6|workday:churchdwight.wd1/chdcareers": {
+   "opened_at": "2026-12-13T01:28:02+00:00"
+  },
   "R6|workday:commercebank.wd1/commercejobs": {
    "opened_at": "2026-12-11T17:57:40+00:00"
   },
@@ -176,6 +182,9 @@
   },
   "R6|workday:dmainc.wd5/dma": {
    "opened_at": "2026-12-11T17:57:40+00:00"
+  },
+  "R6|workday:draftkings.wd1/employee_referral_portal": {
+   "opened_at": "2026-12-13T01:28:02+00:00"
   },
   "R6|workday:drivetime.wd1/drivetime": {
    "opened_at": "2026-12-11T17:57:40+00:00"
@@ -228,11 +237,35 @@
   "R6|workday:mmc.wd1/mmc": {
    "opened_at": "2026-12-11T01:54:42+00:00"
   },
+  "R6|workday:mpc.wd1/mpccareers": {
+   "opened_at": "2026-12-13T01:28:02+00:00"
+  },
+  "R6|workday:nationwide.wd1/nationwide_career": {
+   "opened_at": "2026-12-13T01:28:02+00:00"
+  },
+  "R6|workday:nb.wd1/nbcareers": {
+   "opened_at": "2026-12-13T01:28:02+00:00"
+  },
+  "R6|workday:northwesternmutual.wd5/corporate-careers": {
+   "opened_at": "2026-12-13T01:28:02+00:00"
+  },
+  "R6|workday:novanta.wd5/novanta-careers": {
+   "opened_at": "2026-12-13T01:28:02+00:00"
+  },
+  "R6|workday:pg.wd5/1000": {
+   "opened_at": "2026-12-13T01:28:02+00:00"
+  },
   "R6|workday:pimco.wd1/pimco-careers": {
    "opened_at": "2026-12-11T17:57:40+00:00"
   },
+  "R6|workday:polaris.wd5/polarisjobs": {
+   "opened_at": "2026-12-13T01:28:02+00:00"
+  },
   "R6|workday:q2ebanking.wd5/q2": {
    "opened_at": "2026-12-11T17:57:40+00:00"
+  },
+  "R6|workday:rb.wd5/frs": {
+   "opened_at": "2026-12-13T01:28:02+00:00"
   },
   "R6|workday:rbc.wd3/rbcearlytalent1": {
    "opened_at": "2026-12-12T09:22:02+00:00"
@@ -248,10 +281,16 @@
   },
   "R6|workday:rockwellautomation.wd1/external_rockwell_automation": {
    "opened_at": "2026-12-11T01:54:42+00:00"
+  },
+  "R6|workday:thehartford.wd5/careers_external": {
+   "opened_at": "2026-12-13T01:28:02+00:00"
+  },
+  "R6|workday:vanguard.wd5/contractors_restricted": {
+   "opened_at": "2026-12-13T01:28:02+00:00"
   }
  },
  "last_health_ntfy_at": "2026-10-04T22:37:05+00:00",
- "last_run_at": "2026-12-12T09:22:02+00:00",
+ "last_run_at": "2026-12-13T01:28:02+00:00",
  "runner": "actions",
  "runs": [
   {
@@ -25849,6 +25888,87 @@
    },
    "runner": "actions",
    "seconds": 119.8
+  },
+  {
+   "at": "2026-12-13T01:28:02+00:00",
+   "boards_polled": 397,
+   "boards_skipped_budget": 0,
+   "families": {
+    "ashby": {
+     "errors": 0,
+     "jobs": 87,
+     "matches": 0,
+     "newest": "2026-12-13",
+     "ok": 87,
+     "postings": 5131,
+     "seconds": 3.23
+    },
+    "greenhouse": {
+     "errors": 1,
+     "jobs": 160,
+     "matches": 1,
+     "newest": "2026-12-12",
+     "ok": 159,
+     "postings": 21720,
+     "seconds": 5.5
+    },
+    "lever": {
+     "errors": 0,
+     "jobs": 23,
+     "matches": 0,
+     "newest": "2026-12-11",
+     "ok": 23,
+     "postings": 1647,
+     "seconds": 16.01
+    },
+    "simplify": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 2,
+     "newest": "2026-12-12",
+     "ok": 1,
+     "postings": 5045,
+     "seconds": 0.33
+    },
+    "smartrecruiters": {
+     "errors": 0,
+     "jobs": 13,
+     "matches": 0,
+     "newest": "2026-12-12",
+     "ok": 13,
+     "postings": 1027,
+     "seconds": 3.31
+    },
+    "speedyapply": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 0,
+     "newest": "2026-12-13",
+     "ok": 1,
+     "postings": 769,
+     "seconds": 0.05
+    },
+    "vanshb03": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 0,
+     "newest": "2026-12-12",
+     "ok": 1,
+     "postings": 2710,
+     "seconds": 0.17
+    },
+    "workday": {
+     "errors": 81,
+     "jobs": 114,
+     "matches": 0,
+     "newest": "2026-12-13",
+     "ok": 33,
+     "postings": 1949,
+     "seconds": 648.59
+    }
+   },
+   "runner": "actions",
+   "seconds": 101.7
   }
  ],
  "version": 1,
