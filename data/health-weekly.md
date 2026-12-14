@@ -1,26 +1,27 @@
-# intern-radar weekly health — 2026-W50
+# intern-radar weekly health — 2026-W51
 
-Runs this week: 15
+Runs this week: 13
 
 | family | matched postings | unique finds (30 d) |
 |---|---|---|
 | ashby | 0 | 0 |
-| greenhouse | 18 | 2 |
+| greenhouse | 13 | 2 |
 | lever | 0 | 0 |
-| simplify | 30 | 2 |
+| simplify | 26 | 2 |
 | smartrecruiters | 0 | 0 |
 | speedyapply | 0 | 0 |
 | vanshb03 | 0 | 0 |
-| workday | 0 | 1 |
+| workday | 3 | 3 |
 
 ## Head start over simplify (median hours, n ≥ 5)
 
 
-## Disabled boards (143)
+## Disabled boards (242)
 
 - ashby:atomicsemi
 - ashby:maximor
 - ashby:whatnot
+- greenhouse:amca
 - greenhouse:amplitude
 - greenhouse:aperaaiinc
 - greenhouse:clickhouse
@@ -31,21 +32,35 @@ Runs this week: 15
 - greenhouse:xai
 - lever:cesiumastro
 - workday:abb.wd3/external_career_page
+- workday:aksteel.wd1/careers
+- workday:amat.wd1/external
+- workday:ameren.wd1/external
+- workday:amgen.wd1/careers
+- workday:archgroup.wd1/careers
 - workday:aspentech.wd5/aspentech
 - workday:assurant.wd1/assurant_careers
+- workday:atcllc.wd5/atcllc
 - workday:autostore.wd3/autostore
 - workday:avav.wd1/avav
+- workday:avisbudget.wd1/abg_careers
+- workday:axcelis.wd1/axcelis
 - workday:bah.wd1/bah_jobs
 - workday:bah.wd1/confidential
 - workday:baird.wd1/careers
 - workday:barclays.wd3/external_career_site_barclays
 - workday:barr.wd1/barrcareers
 - workday:basspro.wd1/careers
+- workday:bcbsks.wd1/external
 - workday:blackrock.wd1/blackrock_professional
+- workday:blueorigin.wd5/blueorigin
 - workday:bmo.wd3/campus
 - workday:bmo.wd3/external
 - workday:bmo.wd3/privileged
+- workday:boeing.wd1/external_careers
+- workday:boeing.wd1/intern
 - workday:bpinternational.wd3/bpprivateexternalcareerssite
+- workday:brunswick.wd1/search
+- workday:burlington.wd5/burlingtoncareers
 - workday:caci.wd1/external
 - workday:cadence.wd1/external_careers
 - workday:cae.wd3/career
@@ -53,20 +68,38 @@ Runs this week: 15
 - workday:campbellsoup.wd5/externalcareers_globalsite
 - workday:capgroup.wd1/capitalgroupcareers
 - workday:cardinalhealth.wd1/ext
+- workday:cat.wd5/caterpillarcareers
+- workday:cboe.wd1/external_career_cboe
 - workday:centene.wd5/centene_external
+- workday:chamberlain.wd1/chamberlain_group
 - workday:chartermfg.wd5/charter_careers
 - workday:chrobinson.wd5/chrobinson
+- workday:churchdwight.wd1/chdcareers
 - workday:cibc.wd3/search
+- workday:clarios.wd5/clarioscareers
 - workday:clearwateranalytics.wd1/clearwater_analytics_careers
 - workday:cmegroup.wd1/cme_careers
 - workday:cna.wd1/cna_careers
 - workday:comcast.wd5/comcast_careers
+- workday:commercebank.wd1/commercejobs
+- workday:conagrabrands.wd1/careers_us
+- workday:coreandmain.wd1/coreandmain
+- workday:costar.wd1/costar_campus
 - workday:cox.wd1/cox_external_career_site_1
+- workday:danaher.wd1/danaherjobs
+- workday:dfwairport.wd5/external
+- workday:disney.wd5/disneycareerdc
+- workday:dmainc.wd5/dma
 - workday:dowjones.wd1/dow_jones_career
 - workday:draftkings.wd1/campus_career_portal
+- workday:draftkings.wd1/employee_referral_portal
 - workday:draper.wd5/draper_careers
+- workday:drivetime.wd1/drivetime
 - workday:ecolab.wd1/ecolab_external
+- workday:elevancehealth.wd1/elv-et
+- workday:elkay.wd1/elkay_external
 - workday:emcins.wd5/emc_careers
+- workday:emcins.wd5/emc_internships
 - workday:ercot.wd1/ercot_careers
 - workday:fifththird.wd5/53careers
 - workday:fis.wd5/searchjobs
@@ -76,25 +109,51 @@ Runs this week: 15
 - workday:freddiemac.wd5/external
 - workday:gaig.wd1/gaig_external
 - workday:gartner.wd5/ext
+- workday:gdit.wd5/external_career_site
 - workday:geaerospace.wd5/ge_externalsite
 - workday:gehc.wd5/gehc_externalsite
+- workday:generac.wd5/external
 - workday:generalmotors.wd5/careers_gm
+- workday:genpt.wd1/careers
 - workday:gevernova.wd5/only_confidential_executive_recruiting
 - workday:gevernova.wd5/vernova_externalsite
+- workday:gfs.wd5/usjobs-gen-gfs
+- workday:globalfoundries.wd1/external
 - workday:globalhr.wd5/private_posting_no_tmp
 - workday:globalhr.wd5/rec_rtx_ext_gateway
 - workday:greenheckgroup.wd5/external
 - workday:guardianlife.wd5/guardian-life-careers
+- workday:haier.wd3/ge_appliances
 - workday:hcmportal.wd5/search
 - workday:hcsc.wd1/hcsc_external
 - workday:hitachi.wd1/hitachi
+- workday:hl.wd1/campus
+- workday:hntb.wd5/hntb_careers
+- workday:hntb.wd5/hntb_university_careers
+- workday:homedepot.wd5/careerdepot
+- workday:hp.wd5/externalcareersite
+- workday:hp.wd5/exteu-ac-careersite
+- workday:humana.wd5/humana_external_career_site
+- workday:hyperiongrp.wd3/hyperion_external
 - workday:hyvee.wd1/hyveecareers
+- workday:iatinsurancegroup.wd1/iat
 - workday:iberdrola.wd3/iberdrola
+- workday:icf.wd5/icfexternal_career_site
+- workday:igsenergy.wd1/igs
+- workday:ingredion.wd1/ingredioncareers
+- workday:inmar.wd1/inmarcareers
+- workday:intel.wd1/external
+- workday:invesco.wd1/ivzearlycareers
 - workday:itron.wd5/itron
 - workday:jabil.wd5/jabil_careers
+- workday:jci.wd5/jci
 - workday:jj.wd5/jj
+- workday:kbr.wd5/kbr_careers
+- workday:kla.wd1/search
+- workday:kla.wd1/ur
 - workday:labcorp.wd1/external
 - workday:landolakes.wd1/landolakes
+- workday:leidos.wd5/external
 - workday:liveramp.wd5/liverampcareers
 - workday:lowes.wd5/lws_external_cs
 - workday:lplfinancial.wd1/university
@@ -103,15 +162,26 @@ Runs this week: 15
 - workday:manulife.wd3/mfcjh_jobs
 - workday:marvell.wd1/marvellcareers
 - workday:marvell.wd1/marvellcareers2
+- workday:mastercard.wd1/corporatecareers
 - workday:mckesson.wd3/external_careers
+- workday:medline.wd5/medline
 - workday:medtronic.wd1/medtroniccareers
 - workday:medtronic.wd1/redeploymentmedtroniccareers
+- workday:meijer.wd5/meijer
 - workday:mfs.wd1/mfs-careers
 - workday:micron.wd1/external
+- workday:mmc.wd1/mmc
+- workday:modernatx.wd1/m_tx
 - workday:momentive.wd1/mc
 - workday:moog.wd5/moog_external_career_site
+- workday:motorolasolutions.wd5/careers
+- workday:mpc.wd1/mpccareers
 - workday:msd.wd5/searchjobs
+- workday:nasdaq.wd1/global_external_site
+- workday:nationwide.wd1/nationwide_career
+- workday:nb.wd1/nbcareers
 - workday:nebraskablue.wd1/bcbsne
+- workday:nebraskamed.wd5/nm
 - workday:nelnet.wd1/mynelnet
 - workday:newrez.wd1/nrz
 - workday:ngc.wd1/northrop_grumman_external_site
@@ -119,27 +189,51 @@ Runs this week: 15
 - workday:nike.wd1/nke
 - workday:nisource.wd1/nisource
 - workday:njm.wd1/njm
+- workday:northwesternmutual.wd5/corporate-careers
+- workday:novanta.wd5/novanta-careers
 - workday:ntrs.wd1/northerntrust
 - workday:ntst.wd1/careers
+- workday:nvidia.wd5/nvidiaexternalcareersite
 - workday:nxp.wd3/careers
 - workday:onehealthineers.wd3/shsjb
+- workday:oshkoshcorporation.wd5/oshkosh
 - workday:osv-cci.wd1/ccicareers
 - workday:pacificlife.wd1/pacificlifecareers
 - workday:pae.wd1/amentum_careers
 - workday:paloaltonetworks.wd5/panwexternalcareers
+- workday:parsons.wd5/search
+- workday:pg.wd5/1000
 - workday:philips.wd3/jobs-and-careers
+- workday:pimco.wd1/pimco-careers
+- workday:poet.wd1/poet
+- workday:polaris.wd5/polarisjobs
+- workday:premierinc.wd1/external_professional
 - workday:psu.wd1/psu_staff
+- workday:q2ebanking.wd5/q2
+- workday:qtsdatacenters.wd5/qts
+- workday:rb.wd5/frs
+- workday:rbc.wd3/rbcearlytalent1
 - workday:rbc.wd3/rbcglobal1
+- workday:redhat.wd5/jobs
 - workday:regeneron.wd1/careers
 - workday:relx.wd3/lexisnexislegal
+- workday:repsol.wd3/repsol
 - workday:roberthalf.wd1/protivitina
+- workday:rockwellautomation.wd1/external-rockwell-automation-early-careers
+- workday:rockwellautomation.wd1/external_rockwell_automation
 - workday:rsm.wd1/rsmcareers
 - workday:saabusa.wd1/saab_careers
 - workday:sbdinc.wd1/stanley_black_decker_career_site
 - workday:selinc.wd1/sel
 - workday:simon.wd1/simon
+- workday:slihrms.wd3/careers
+- workday:smithnephew.wd5/external
 - workday:snc.wd1/snc_external_career_site
+- workday:sonos.wd1/sonos
 - workday:southstatebank.wd5/external
+- workday:spe.wd1/sonypicturesentertainment
+- workday:spgi.wd5/kensho_careers
+- workday:stryker.wd1/strykercareers
 - workday:swbc.wd1/swbccareers
 - workday:target.wd5/targetcareers
 - workday:tcenergy.wd3/career_site_tc
@@ -147,6 +241,7 @@ Runs this week: 15
 - workday:tel.wd3/tel-careers
 - workday:tencent.wd1/tencent_careers
 - workday:thales.wd3/careers
+- workday:thehartford.wd5/careers_external
 - workday:theocc.wd5/careers
 - workday:thomsonreuters.wd5/external_career_site
 - workday:thrivent.wd5/external
@@ -158,9 +253,13 @@ Runs this week: 15
 - workday:usaa.wd1/usaajobswd
 - workday:usbank.wd1/us_bank_careers
 - workday:usfoods.wd1/usfoodscareersexternal
+- workday:vanguard.wd5/contractors_restricted
+- workday:vanguard.wd5/vanguard_external
 - workday:vermeer.wd5/externalcareersite
+- workday:viavisolutions.wd1/careers
 - workday:wattswater.wd5/intern-external
 - workday:wexinc.wd5/wexinc
+- workday:woodward.wd5/woodward
 
 ## Deep (consider pinning) boards (45)
 
