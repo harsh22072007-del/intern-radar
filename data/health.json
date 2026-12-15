@@ -129,32 +129,14 @@
   "R5|deep-crawl workday:usaa.wd1/usaajobswd": {
    "opened_at": "2026-12-01T20:49:25+00:00"
   },
-  "R6|greenhouse:amca": {
-   "opened_at": "2026-12-13T14:57:09+00:00"
-  },
-  "R6|workday:amgen.wd1/careers": {
-   "opened_at": "2026-12-13T01:28:02+00:00"
-  },
-  "R6|workday:archgroup.wd1/careers": {
-   "opened_at": "2026-12-13T14:57:09+00:00"
-  },
-  "R6|workday:churchdwight.wd1/chdcareers": {
-   "opened_at": "2026-12-13T01:28:02+00:00"
-  },
-  "R6|workday:clarios.wd5/clarioscareers": {
-   "opened_at": "2026-12-13T14:57:09+00:00"
-  },
-  "R6|workday:draftkings.wd1/employee_referral_portal": {
-   "opened_at": "2026-12-13T01:28:02+00:00"
-  },
   "R6|workday:fmr.wd1/targeted": {
    "opened_at": "2026-12-14T23:14:47+00:00"
   },
-  "R6|workday:globalfoundries.wd1/external": {
-   "opened_at": "2026-12-13T14:57:09+00:00"
-  },
   "R6|workday:gnw.wd1/gnw": {
    "opened_at": "2026-12-14T23:14:47+00:00"
+  },
+  "R6|workday:hpe.wd5/jobsathpe": {
+   "opened_at": "2026-12-15T16:58:26+00:00"
   },
   "R6|workday:kla.wd1/search": {
    "opened_at": "2026-12-14T05:32:57+00:00"
@@ -162,57 +144,33 @@
   "R6|workday:michelinhr.wd3/michelin": {
    "opened_at": "2026-12-14T23:14:47+00:00"
   },
-  "R6|workday:mpc.wd1/mpccareers": {
-   "opened_at": "2026-12-13T01:28:02+00:00"
-  },
-  "R6|workday:nationwide.wd1/nationwide_career": {
-   "opened_at": "2026-12-13T01:28:02+00:00"
-  },
-  "R6|workday:nb.wd1/nbcareers": {
-   "opened_at": "2026-12-13T01:28:02+00:00"
-  },
-  "R6|workday:northwesternmutual.wd5/corporate-careers": {
-   "opened_at": "2026-12-13T01:28:02+00:00"
-  },
-  "R6|workday:novanta.wd5/novanta-careers": {
-   "opened_at": "2026-12-13T01:28:02+00:00"
-  },
   "R6|workday:ovintiv.wd3/ovintivcareers": {
    "opened_at": "2026-12-14T23:14:47+00:00"
   },
   "R6|workday:peak6group.wd1/apexfintechsolutions": {
    "opened_at": "2026-12-14T23:14:47+00:00"
   },
-  "R6|workday:pg.wd5/1000": {
-   "opened_at": "2026-12-13T01:28:02+00:00"
+  "R6|workday:priceline.wd1/priceline-collegehiring": {
+   "opened_at": "2026-12-15T16:58:26+00:00"
   },
-  "R6|workday:polaris.wd5/polarisjobs": {
-   "opened_at": "2026-12-13T01:28:02+00:00"
+  "R6|workday:primient.wd1/external_careers": {
+   "opened_at": "2026-12-15T16:58:26+00:00"
   },
   "R6|workday:pwc.wd3/us_entry_level_careers": {
    "opened_at": "2026-12-14T23:14:47+00:00"
   },
-  "R6|workday:qtsdatacenters.wd5/qts": {
-   "opened_at": "2026-12-13T14:57:09+00:00"
+  "R6|workday:raymondjames.wd1/raymondjamesearlycareers": {
+   "opened_at": "2026-12-15T16:58:26+00:00"
   },
-  "R6|workday:rb.wd5/frs": {
-   "opened_at": "2026-12-13T01:28:02+00:00"
-  },
-  "R6|workday:stryker.wd1/strykercareers": {
-   "opened_at": "2026-12-13T14:57:09+00:00"
-  },
-  "R6|workday:thehartford.wd5/careers_external": {
-   "opened_at": "2026-12-13T01:28:02+00:00"
+  "R6|workday:ryancompanies.wd5/ryancompanies": {
+   "opened_at": "2026-12-15T16:58:26+00:00"
   },
   "R6|workday:tjx.wd1/tjx_external": {
    "opened_at": "2026-12-14T23:14:47+00:00"
-  },
-  "R6|workday:vanguard.wd5/contractors_restricted": {
-   "opened_at": "2026-12-13T01:28:02+00:00"
   }
  },
  "last_health_ntfy_at": "2026-10-04T22:37:05+00:00",
- "last_run_at": "2026-12-14T23:14:47+00:00",
+ "last_run_at": "2026-12-15T16:58:26+00:00",
  "runner": "actions",
  "runs": [
   {
@@ -26134,6 +26092,87 @@
    },
    "runner": "actions",
    "seconds": 107.8
+  },
+  {
+   "at": "2026-12-15T16:58:26+00:00",
+   "boards_polled": 374,
+   "boards_skipped_budget": 0,
+   "families": {
+    "ashby": {
+     "errors": 0,
+     "jobs": 87,
+     "matches": 0,
+     "newest": "2026-12-15",
+     "ok": 87,
+     "postings": 5079,
+     "seconds": 9.5
+    },
+    "greenhouse": {
+     "errors": 0,
+     "jobs": 159,
+     "matches": 1,
+     "newest": "2026-12-15",
+     "ok": 159,
+     "postings": 21575,
+     "seconds": 14.03
+    },
+    "lever": {
+     "errors": 0,
+     "jobs": 23,
+     "matches": 0,
+     "newest": "2026-12-15",
+     "ok": 23,
+     "postings": 1622,
+     "seconds": 24.71
+    },
+    "simplify": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 2,
+     "newest": "2026-12-15",
+     "ok": 1,
+     "postings": 5126,
+     "seconds": 0.6
+    },
+    "smartrecruiters": {
+     "errors": 0,
+     "jobs": 13,
+     "matches": 0,
+     "newest": "2026-12-15",
+     "ok": 13,
+     "postings": 1017,
+     "seconds": 5.39
+    },
+    "speedyapply": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 0,
+     "newest": "2026-12-15",
+     "ok": 1,
+     "postings": 751,
+     "seconds": 0.06
+    },
+    "vanshb03": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 0,
+     "newest": "2026-12-15",
+     "ok": 1,
+     "postings": 2802,
+     "seconds": 0.14
+    },
+    "workday": {
+     "errors": 59,
+     "jobs": 92,
+     "matches": 0,
+     "newest": "2026-12-15",
+     "ok": 33,
+     "postings": 1992,
+     "seconds": 475.71
+    }
+   },
+   "runner": "actions",
+   "seconds": 86.1
   }
  ],
  "version": 1,
