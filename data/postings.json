@@ -57662,14 +57662,15 @@
   "source": "workday"
  },
  "url:https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/indiana---indianapolis/summer-2027-intern---finance-operations-associate_jr359638-2": {
-  "company": "salesforce",
-  "title": "Summer 2027 Intern - Finance Operations Associate",
+  "company": "Salesforce",
+  "title": "Finance Intern - Finance Operations Associate",
   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-2",
   "locations": [
-   "3 Locations"
+   "Indianapolis, IN",
+   "Atlanta, GA"
   ],
-  "posted_at": "2026-10-03",
-  "source": "workday"
+  "posted_at": "2026-12-16",
+  "source": "simplify"
  },
  "url:https://salesforce.wd12.myworkdayjobs.com/external_career_site/job/indiana---indianapolis/summer-2027-intern---q2c-innovation_jr366377-1": {
   "company": "salesforce",
@@ -57756,6 +57757,17 @@
    "Burlington, MA"
   ],
   "posted_at": "2026-05-07",
+  "source": "simplify"
+ },
+ "url:https://salesforce.wd12.myworkdayjobs.com/futureforce_internships/job/indiana---indianapolis/summer-2027-intern---finance-operations-associate_jr359638-1": {
+  "company": "Salesforce",
+  "title": "Finance Intern - Finance Operations Associate",
+  "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/Indiana---Indianapolis/Summer-2027-Intern---Finance-Operations-Associate_JR359638-1",
+  "locations": [
+   "Indianapolis, IN",
+   "Atlanta, GA"
+  ],
+  "posted_at": "2026-12-16",
   "source": "simplify"
  },
  "url:https://salesforce.wd12.myworkdayjobs.com/futureforce_internships/job/mexico---mexico-city/ai-builder-intern--mexico-_jr359971-1": {
