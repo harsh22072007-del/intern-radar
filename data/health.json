@@ -165,8 +165,14 @@
   "R6|workday:dickssportinggoods.wd1/dsg": {
    "opened_at": "2026-12-16T18:50:12+00:00"
   },
+  "R6|workday:dimensional.wd5/dfa_careers": {
+   "opened_at": "2026-12-18T14:53:44+00:00"
+  },
   "R6|workday:directv.wd1/careers": {
    "opened_at": "2026-12-16T18:50:12+00:00"
+  },
+  "R6|workday:dtna.wd5/dtna_affiliate": {
+   "opened_at": "2026-12-18T14:53:44+00:00"
   },
   "R6|workday:equifax.wd5/ur_external": {
    "opened_at": "2026-12-17T00:51:56+00:00"
@@ -176,6 +182,9 @@
   },
   "R6|workday:gilead.wd1/gileadcareers": {
    "opened_at": "2026-12-17T22:59:47+00:00"
+  },
+  "R6|workday:gnw.wd1/enact_mi": {
+   "opened_at": "2026-12-18T14:53:44+00:00"
   },
   "R6|workday:insulet.wd5/insuletcareers": {
    "opened_at": "2026-12-17T22:59:47+00:00"
@@ -198,12 +207,24 @@
   "R6|workday:spgi.wd5/spgi_careers": {
    "opened_at": "2026-12-16T18:50:12+00:00"
   },
+  "R6|workday:sterlingmets.wd5/mets": {
+   "opened_at": "2026-12-18T14:53:44+00:00"
+  },
+  "R6|workday:sunlife.wd3/campus": {
+   "opened_at": "2026-12-18T14:53:44+00:00"
+  },
+  "R6|workday:troweprice.wd5/troweprice": {
+   "opened_at": "2026-12-18T14:53:44+00:00"
+  },
   "R6|workday:ttc.wd1/toro_external_careers": {
    "opened_at": "2026-12-18T08:02:50+00:00"
+  },
+  "R6|workday:wellington.wd5/external": {
+   "opened_at": "2026-12-18T14:53:44+00:00"
   }
  },
  "last_health_ntfy_at": "2026-10-04T22:37:05+00:00",
- "last_run_at": "2026-12-18T08:02:50+00:00",
+ "last_run_at": "2026-12-18T14:53:44+00:00",
  "runner": "actions",
  "runs": [
   {
@@ -26935,6 +26956,87 @@
    },
    "runner": "actions",
    "seconds": 63.0
+  },
+  {
+   "at": "2026-12-18T14:53:44+00:00",
+   "boards_polled": 379,
+   "boards_skipped_budget": 0,
+   "families": {
+    "ashby": {
+     "errors": 0,
+     "jobs": 101,
+     "matches": 0,
+     "newest": "2026-12-18",
+     "ok": 101,
+     "postings": 6568,
+     "seconds": 6.42
+    },
+    "greenhouse": {
+     "errors": 0,
+     "jobs": 169,
+     "matches": 0,
+     "newest": "2026-12-18",
+     "ok": 169,
+     "postings": 23312,
+     "seconds": 13.28
+    },
+    "lever": {
+     "errors": 0,
+     "jobs": 23,
+     "matches": 0,
+     "newest": "2026-12-17",
+     "ok": 23,
+     "postings": 1630,
+     "seconds": 6.95
+    },
+    "simplify": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 4,
+     "newest": "2026-12-18",
+     "ok": 1,
+     "postings": 5137,
+     "seconds": 0.3
+    },
+    "smartrecruiters": {
+     "errors": 0,
+     "jobs": 15,
+     "matches": 0,
+     "newest": "2026-12-18",
+     "ok": 15,
+     "postings": 1010,
+     "seconds": 5.39
+    },
+    "speedyapply": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 0,
+     "newest": "2026-12-18",
+     "ok": 1,
+     "postings": 708,
+     "seconds": 0.14
+    },
+    "vanshb03": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 0,
+     "newest": "2026-12-18",
+     "ok": 1,
+     "postings": 2888,
+     "seconds": 0.18
+    },
+    "workday": {
+     "errors": 35,
+     "jobs": 71,
+     "matches": 0,
+     "newest": "2026-12-18",
+     "ok": 36,
+     "postings": 1860,
+     "seconds": 334.21
+    }
+   },
+   "runner": "actions",
+   "seconds": 61.4
   }
  ],
  "version": 1,
