@@ -135,6 +135,9 @@
   "R6|workday:bpinternational.wd3/bpearlycareers": {
    "opened_at": "2026-12-18T08:02:50+00:00"
   },
+  "R6|workday:cibc.wd3/campus": {
+   "opened_at": "2026-12-19T21:59:25+00:00"
+  },
   "R6|workday:clr.wd5/clr_careers": {
    "opened_at": "2026-12-17T22:59:47+00:00"
   },
@@ -188,7 +191,7 @@
   }
  },
  "last_health_ntfy_at": "2026-10-04T22:37:05+00:00",
- "last_run_at": "2026-12-19T18:43:28+00:00",
+ "last_run_at": "2026-12-19T21:59:25+00:00",
  "runner": "actions",
  "runs": [
   {
@@ -27487,6 +27490,87 @@
    },
    "runner": "actions",
    "seconds": 15.4
+  },
+  {
+   "at": "2026-12-19T21:59:25+00:00",
+   "boards_polled": 336,
+   "boards_skipped_budget": 0,
+   "families": {
+    "ashby": {
+     "errors": 0,
+     "jobs": 87,
+     "matches": 0,
+     "newest": "2026-12-19",
+     "ok": 87,
+     "postings": 5086,
+     "seconds": 3.78
+    },
+    "greenhouse": {
+     "errors": 0,
+     "jobs": 159,
+     "matches": 1,
+     "newest": "2026-12-19",
+     "ok": 159,
+     "postings": 21558,
+     "seconds": 5.23
+    },
+    "lever": {
+     "errors": 0,
+     "jobs": 23,
+     "matches": 0,
+     "newest": "2026-12-18",
+     "ok": 23,
+     "postings": 1626,
+     "seconds": 21.1
+    },
+    "simplify": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 4,
+     "newest": "2026-12-19",
+     "ok": 1,
+     "postings": 5155,
+     "seconds": 0.26
+    },
+    "smartrecruiters": {
+     "errors": 0,
+     "jobs": 13,
+     "matches": 0,
+     "newest": "2026-12-19",
+     "ok": 13,
+     "postings": 993,
+     "seconds": 3.93
+    },
+    "speedyapply": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 0,
+     "newest": "2026-12-19",
+     "ok": 1,
+     "postings": 689,
+     "seconds": 0.12
+    },
+    "vanshb03": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 0,
+     "newest": "2026-12-19",
+     "ok": 1,
+     "postings": 2944,
+     "seconds": 0.16
+    },
+    "workday": {
+     "errors": 23,
+     "jobs": 54,
+     "matches": 0,
+     "newest": "2026-12-19",
+     "ok": 31,
+     "postings": 1757,
+     "seconds": 225.86
+    }
+   },
+   "runner": "actions",
+   "seconds": 53.7
   }
  ],
  "version": 1,
