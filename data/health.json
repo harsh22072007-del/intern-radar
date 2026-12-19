@@ -165,6 +165,9 @@
   "R6|workday:lseg.wd3/careers": {
    "opened_at": "2026-12-19T08:28:14+00:00"
   },
+  "R6|workday:revantage.wd1/revantage": {
+   "opened_at": "2026-12-19T18:43:28+00:00"
+  },
   "R6|workday:sterlingmets.wd5/mets": {
    "opened_at": "2026-12-18T14:53:44+00:00"
   },
@@ -185,7 +188,7 @@
   }
  },
  "last_health_ntfy_at": "2026-10-04T22:37:05+00:00",
- "last_run_at": "2026-12-19T14:32:12+00:00",
+ "last_run_at": "2026-12-19T18:43:28+00:00",
  "runner": "actions",
  "runs": [
   {
@@ -27403,6 +27406,87 @@
    },
    "runner": "actions",
    "seconds": 68.0
+  },
+  {
+   "at": "2026-12-19T18:43:28+00:00",
+   "boards_polled": 46,
+   "boards_skipped_budget": 0,
+   "families": {
+    "ashby": {
+     "errors": 0,
+     "jobs": 4,
+     "matches": 0,
+     "newest": "2026-12-19",
+     "ok": 4,
+     "postings": 365,
+     "seconds": 0.72
+    },
+    "greenhouse": {
+     "errors": 0,
+     "jobs": 30,
+     "matches": 1,
+     "newest": "2026-12-18",
+     "ok": 30,
+     "postings": 6779,
+     "seconds": 2.57
+    },
+    "lever": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 0,
+     "newest": "2026-12-18",
+     "ok": 1,
+     "postings": 315,
+     "seconds": 1.07
+    },
+    "simplify": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 4,
+     "newest": "2026-12-19",
+     "ok": 1,
+     "postings": 5155,
+     "seconds": 0.32
+    },
+    "smartrecruiters": {
+     "errors": 0,
+     "jobs": 5,
+     "matches": 0,
+     "newest": "2026-12-18",
+     "ok": 5,
+     "postings": 186,
+     "seconds": 1.46
+    },
+    "speedyapply": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 0,
+     "newest": "2026-12-19",
+     "ok": 1,
+     "postings": 689,
+     "seconds": 0.05
+    },
+    "vanshb03": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 0,
+     "newest": "2026-12-19",
+     "ok": 1,
+     "postings": 2931,
+     "seconds": 0.11
+    },
+    "workday": {
+     "errors": 3,
+     "jobs": 6,
+     "matches": 0,
+     "newest": "2026-12-19",
+     "ok": 3,
+     "postings": 58,
+     "seconds": 27.89
+    }
+   },
+   "runner": "actions",
+   "seconds": 15.4
   }
  ],
  "version": 1,
