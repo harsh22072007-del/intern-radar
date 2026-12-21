@@ -141,14 +141,11 @@
   "R6|workday:ameriprise.wd5/ameriprise": {
    "opened_at": "2026-12-20T11:58:39+00:00"
   },
+  "R6|workday:athene.wd5/athene_careers": {
+   "opened_at": "2026-12-21T22:55:56+00:00"
+  },
   "R6|workday:chevron.wd5/university": {
    "opened_at": "2026-12-20T20:41:03+00:00"
-  },
-  "R6|workday:cibc.wd3/campus": {
-   "opened_at": "2026-12-19T21:59:25+00:00"
-  },
-  "R6|workday:revantage.wd1/revantage": {
-   "opened_at": "2026-12-19T18:43:28+00:00"
   },
   "R6|workday:swa.wd1/external": {
    "opened_at": "2026-12-20T06:04:40+00:00"
@@ -158,7 +155,7 @@
   }
  },
  "last_health_ntfy_at": "2026-10-04T22:37:05+00:00",
- "last_run_at": "2026-12-21T16:02:54+00:00",
+ "last_run_at": "2026-12-21T22:55:56+00:00",
  "runner": "actions",
  "runs": [
   {
@@ -28186,6 +28183,87 @@
    },
    "runner": "actions",
    "seconds": 74.4
+  },
+  {
+   "at": "2026-12-21T22:55:56+00:00",
+   "boards_polled": 360,
+   "boards_skipped_budget": 0,
+   "families": {
+    "ashby": {
+     "errors": 0,
+     "jobs": 101,
+     "matches": 0,
+     "newest": "2026-12-21",
+     "ok": 101,
+     "postings": 6541,
+     "seconds": 6.5
+    },
+    "greenhouse": {
+     "errors": 0,
+     "jobs": 169,
+     "matches": 1,
+     "newest": "2026-12-21",
+     "ok": 169,
+     "postings": 23232,
+     "seconds": 14.34
+    },
+    "lever": {
+     "errors": 0,
+     "jobs": 23,
+     "matches": 0,
+     "newest": "2026-12-21",
+     "ok": 23,
+     "postings": 1628,
+     "seconds": 22.94
+    },
+    "simplify": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 4,
+     "newest": "2026-12-21",
+     "ok": 1,
+     "postings": 5105,
+     "seconds": 0.36
+    },
+    "smartrecruiters": {
+     "errors": 0,
+     "jobs": 15,
+     "matches": 0,
+     "newest": "2026-12-21",
+     "ok": 15,
+     "postings": 988,
+     "seconds": 4.28
+    },
+    "speedyapply": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 0,
+     "newest": "2026-12-19",
+     "ok": 1,
+     "postings": 685,
+     "seconds": 0.05
+    },
+    "vanshb03": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 0,
+     "newest": "2026-12-21",
+     "ok": 1,
+     "postings": 2948,
+     "seconds": 0.13
+    },
+    "workday": {
+     "errors": 20,
+     "jobs": 52,
+     "matches": 0,
+     "newest": "2026-12-21",
+     "ok": 32,
+     "postings": 873,
+     "seconds": 211.98
+    }
+   },
+   "runner": "actions",
+   "seconds": 51.0
   }
  ],
  "version": 1,
