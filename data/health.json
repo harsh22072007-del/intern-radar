@@ -144,9 +144,6 @@
   "R6|workday:cibc.wd3/campus": {
    "opened_at": "2026-12-19T21:59:25+00:00"
   },
-  "R6|workday:conocophillips.wd1/external": {
-   "opened_at": "2026-12-18T23:32:28+00:00"
-  },
   "R6|workday:lseg.wd3/careers": {
    "opened_at": "2026-12-19T08:28:14+00:00"
   },
@@ -164,7 +161,7 @@
   }
  },
  "last_health_ntfy_at": "2026-10-04T22:37:05+00:00",
- "last_run_at": "2026-12-20T20:41:03+00:00",
+ "last_run_at": "2026-12-21T00:20:20+00:00",
  "runner": "actions",
  "runs": [
   {
@@ -27949,8 +27946,89 @@
    },
    "runner": "actions",
    "seconds": 35.2
+  },
+  {
+   "at": "2026-12-21T00:20:20+00:00",
+   "boards_polled": 145,
+   "boards_skipped_budget": 0,
+   "families": {
+    "ashby": {
+     "errors": 0,
+     "jobs": 34,
+     "matches": 0,
+     "newest": "2026-12-20",
+     "ok": 34,
+     "postings": 1952,
+     "seconds": 1.68
+    },
+    "greenhouse": {
+     "errors": 0,
+     "jobs": 76,
+     "matches": 1,
+     "newest": "2026-12-20",
+     "ok": 76,
+     "postings": 10634,
+     "seconds": 3.03
+    },
+    "lever": {
+     "errors": 0,
+     "jobs": 11,
+     "matches": 0,
+     "newest": "2026-12-18",
+     "ok": 11,
+     "postings": 645,
+     "seconds": 14.96
+    },
+    "simplify": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 4,
+     "newest": "2026-12-20",
+     "ok": 1,
+     "postings": 5153,
+     "seconds": 0.29
+    },
+    "smartrecruiters": {
+     "errors": 0,
+     "jobs": 7,
+     "matches": 0,
+     "newest": "2026-12-19",
+     "ok": 7,
+     "postings": 363,
+     "seconds": 2.63
+    },
+    "speedyapply": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 0,
+     "newest": "2026-12-21",
+     "ok": 1,
+     "postings": 688,
+     "seconds": 0.04
+    },
+    "vanshb03": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 0,
+     "newest": "2026-12-19",
+     "ok": 1,
+     "postings": 2957,
+     "seconds": 0.15
+    },
+    "workday": {
+     "errors": 9,
+     "jobs": 17,
+     "matches": 0,
+     "newest": "2026-12-21",
+     "ok": 8,
+     "postings": 1182,
+     "seconds": 83.39
+    }
+   },
+   "runner": "actions",
+   "seconds": 32.8
   }
  ],
  "version": 1,
- "weekly_written_for": "2026-W51"
+ "weekly_written_for": "2026-W52"
 }
