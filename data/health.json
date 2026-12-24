@@ -138,15 +138,12 @@
   "R6|workday:amfam.wd1/amfamgroupinterncareers": {
    "opened_at": "2026-12-23T17:49:40+00:00"
   },
-  "R6|workday:athene.wd5/athene_careers": {
-   "opened_at": "2026-12-21T22:55:56+00:00"
-  },
   "R6|workday:finastra.wd3/finc": {
    "opened_at": "2026-12-22T23:29:04+00:00"
   }
  },
  "last_health_ntfy_at": "2026-10-04T22:37:05+00:00",
- "last_run_at": "2026-12-23T22:48:22+00:00",
+ "last_run_at": "2026-12-24T03:07:41+00:00",
  "runner": "actions",
  "runs": [
   {
@@ -28903,6 +28900,87 @@
    },
    "runner": "actions",
    "seconds": 11.5
+  },
+  {
+   "at": "2026-12-24T03:07:41+00:00",
+   "boards_polled": 341,
+   "boards_skipped_budget": 0,
+   "families": {
+    "ashby": {
+     "errors": 0,
+     "jobs": 95,
+     "matches": 0,
+     "newest": "2026-12-24",
+     "ok": 95,
+     "postings": 6254,
+     "seconds": 5.67
+    },
+    "greenhouse": {
+     "errors": 0,
+     "jobs": 164,
+     "matches": 1,
+     "newest": "2026-12-23",
+     "ok": 164,
+     "postings": 22601,
+     "seconds": 10.7
+    },
+    "lever": {
+     "errors": 0,
+     "jobs": 23,
+     "matches": 0,
+     "newest": "2026-12-23",
+     "ok": 23,
+     "postings": 1616,
+     "seconds": 57.93
+    },
+    "simplify": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 4,
+     "newest": "2026-12-24",
+     "ok": 1,
+     "postings": 5146,
+     "seconds": 0.36
+    },
+    "smartrecruiters": {
+     "errors": 0,
+     "jobs": 15,
+     "matches": 0,
+     "newest": "2026-12-23",
+     "ok": 15,
+     "postings": 991,
+     "seconds": 5.27
+    },
+    "speedyapply": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 0,
+     "newest": "2026-12-24",
+     "ok": 1,
+     "postings": 658,
+     "seconds": 0.18
+    },
+    "vanshb03": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 0,
+     "newest": "2026-12-24",
+     "ok": 1,
+     "postings": 2989,
+     "seconds": 0.2
+    },
+    "workday": {
+     "errors": 9,
+     "jobs": 44,
+     "matches": 1,
+     "newest": "2026-12-24",
+     "ok": 35,
+     "postings": 954,
+     "seconds": 87.48
+    }
+   },
+   "runner": "actions",
+   "seconds": 39.8
   }
  ],
  "version": 1,
