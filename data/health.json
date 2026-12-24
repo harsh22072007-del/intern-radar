@@ -129,12 +129,6 @@
   "R6|workday:abglobal.wd1/abcampuscareers": {
    "opened_at": "2026-12-23T17:49:40+00:00"
   },
-  "R6|workday:adobe.wd5/external_experienced": {
-   "opened_at": "2026-12-22T11:20:02+00:00"
-  },
-  "R6|workday:aero.wd5/external": {
-   "opened_at": "2026-12-22T11:20:02+00:00"
-  },
   "R6|workday:amfam.wd1/amfamgroupinterncareers": {
    "opened_at": "2026-12-23T17:49:40+00:00"
   },
@@ -143,7 +137,7 @@
   }
  },
  "last_health_ntfy_at": "2026-10-04T22:37:05+00:00",
- "last_run_at": "2026-12-24T10:51:07+00:00",
+ "last_run_at": "2026-12-24T17:38:08+00:00",
  "runner": "actions",
  "runs": [
   {
@@ -29062,6 +29056,87 @@
    },
    "runner": "actions",
    "seconds": 48.3
+  },
+  {
+   "at": "2026-12-24T17:38:08+00:00",
+   "boards_polled": 325,
+   "boards_skipped_budget": 0,
+   "families": {
+    "ashby": {
+     "errors": 0,
+     "jobs": 88,
+     "matches": 0,
+     "newest": "2026-12-24",
+     "ok": 88,
+     "postings": 5152,
+     "seconds": 6.65
+    },
+    "greenhouse": {
+     "errors": 0,
+     "jobs": 161,
+     "matches": 1,
+     "newest": "2026-12-24",
+     "ok": 161,
+     "postings": 22229,
+     "seconds": 13.46
+    },
+    "lever": {
+     "errors": 0,
+     "jobs": 23,
+     "matches": 0,
+     "newest": "2026-12-23",
+     "ok": 23,
+     "postings": 1612,
+     "seconds": 38.23
+    },
+    "simplify": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 4,
+     "newest": "2026-12-24",
+     "ok": 1,
+     "postings": 5150,
+     "seconds": 0.35
+    },
+    "smartrecruiters": {
+     "errors": 0,
+     "jobs": 13,
+     "matches": 0,
+     "newest": "2026-12-24",
+     "ok": 13,
+     "postings": 991,
+     "seconds": 4.49
+    },
+    "speedyapply": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 0,
+     "newest": "2026-12-24",
+     "ok": 1,
+     "postings": 658,
+     "seconds": 0.05
+    },
+    "vanshb03": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 0,
+     "newest": "2026-12-24",
+     "ok": 1,
+     "postings": 2993,
+     "seconds": 0.14
+    },
+    "workday": {
+     "errors": 14,
+     "jobs": 40,
+     "matches": 1,
+     "newest": "2026-12-24",
+     "ok": 26,
+     "postings": 782,
+     "seconds": 146.12
+    }
+   },
+   "runner": "actions",
+   "seconds": 50.4
   }
  ],
  "version": 1,
