@@ -1,22 +1,22 @@
-# intern-radar weekly health — 2026-W52
+# intern-radar weekly health — 2026-W53
 
-Runs this week: 26
+Runs this week: 29
 
 | family | matched postings | unique finds (30 d) |
 |---|---|---|
 | ashby | 0 | 0 |
-| greenhouse | 20 | 2 |
+| greenhouse | 29 | 1 |
 | lever | 0 | 0 |
-| simplify | 94 | 4 |
+| simplify | 116 | 4 |
 | smartrecruiters | 0 | 0 |
 | speedyapply | 0 | 0 |
 | vanshb03 | 0 | 0 |
-| workday | 1 | 3 |
+| workday | 22 | 3 |
 
 ## Head start over simplify (median hours, n ≥ 5)
 
 
-## Disabled boards (297)
+## Disabled boards (306)
 
 - ashby:atomicsemi
 - ashby:maximor
@@ -32,14 +32,19 @@ Runs this week: 26
 - greenhouse:xai
 - lever:cesiumastro
 - workday:abb.wd3/external_career_page
+- workday:abglobal.wd1/abcampuscareers
 - workday:abinbev.wd1/usa
+- workday:adobe.wd5/external_experienced
+- workday:aero.wd5/external
 - workday:aes.wd1/aes_us
+- workday:aig.wd1/aig
 - workday:aksteel.wd1/careers
 - workday:alcon.wd5/careers_alcon
 - workday:allegion.wd5/careers
 - workday:amat.wd1/external
 - workday:ameren.wd1/external
 - workday:ameriprise.wd5/ameriprise
+- workday:amfam.wd1/amfamgroupinterncareers
 - workday:amgen.wd1/careers
 - workday:analogdevices.wd1/external
 - workday:aoins.wd5/autoowners
@@ -47,6 +52,7 @@ Runs this week: 26
 - workday:aspentech.wd5/aspentech
 - workday:assurant.wd1/assurant_careers
 - workday:atcllc.wd5/atcllc
+- workday:athene.wd5/athene_careers
 - workday:autostore.wd3/autostore
 - workday:avav.wd1/avav
 - workday:avisbudget.wd1/abg_careers
@@ -124,6 +130,7 @@ Runs this week: 26
 - workday:ercot.wd1/ercot_careers
 - workday:fanniemae.wd1/fanniemaecareers
 - workday:fifththird.wd5/53careers
+- workday:finastra.wd3/finc
 - workday:fis.wd5/searchjobs
 - workday:flextronics.wd1/careers
 - workday:flir.wd1/flircareers
@@ -284,6 +291,7 @@ Runs this week: 26
 - workday:sunlife.wd3/campus
 - workday:swa.wd1/external
 - workday:swbc.wd1/swbccareers
+- workday:swbc.wd1/swivel
 - workday:synchronyfinancial.wd5/university
 - workday:target.wd5/targetcareers
 - workday:tcenergy.wd3/career_site_tc
@@ -315,6 +323,7 @@ Runs this week: 26
 - workday:wexinc.wd5/wexinc
 - workday:wf.wd1/wellsfargojobs
 - workday:woodward.wd5/woodward
+- workday:xcelenergy.wd1/external
 
 ## Deep (consider pinning) boards (45)
 
