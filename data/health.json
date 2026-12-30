@@ -1,5 +1,8 @@
 {
  "alerts": {
+  "R1|workday": {
+   "opened_at": "2026-12-30T07:06:10+00:00"
+  },
   "R5|deep-crawl workday:barclays.wd3/external_career_site_barclays": {
    "opened_at": "2026-12-03T18:43:47+00:00"
   },
@@ -131,7 +134,7 @@
   }
  },
  "last_health_ntfy_at": "2026-10-04T22:37:05+00:00",
- "last_run_at": "2026-12-30T00:22:19+00:00",
+ "last_run_at": "2026-12-30T07:06:10+00:00",
  "runner": "actions",
  "runs": [
   {
@@ -30832,6 +30835,87 @@
    },
    "runner": "actions",
    "seconds": 33.1
+  },
+  {
+   "at": "2026-12-30T07:06:10+00:00",
+   "boards_polled": 336,
+   "boards_skipped_budget": 0,
+   "families": {
+    "ashby": {
+     "errors": 0,
+     "jobs": 94,
+     "matches": 0,
+     "newest": "2026-12-30",
+     "ok": 94,
+     "postings": 5418,
+     "seconds": 4.45
+    },
+    "greenhouse": {
+     "errors": 0,
+     "jobs": 166,
+     "matches": 1,
+     "newest": "2026-12-30",
+     "ok": 166,
+     "postings": 22678,
+     "seconds": 10.9
+    },
+    "lever": {
+     "errors": 0,
+     "jobs": 23,
+     "matches": 0,
+     "newest": "2026-12-30",
+     "ok": 23,
+     "postings": 1600,
+     "seconds": 7.6
+    },
+    "simplify": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 2,
+     "newest": "2026-12-30",
+     "ok": 1,
+     "postings": 5820,
+     "seconds": 0.24
+    },
+    "smartrecruiters": {
+     "errors": 0,
+     "jobs": 13,
+     "matches": 0,
+     "newest": "2026-12-30",
+     "ok": 13,
+     "postings": 993,
+     "seconds": 4.72
+    },
+    "speedyapply": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 0,
+     "newest": "2026-12-30",
+     "ok": 1,
+     "postings": 686,
+     "seconds": 0.17
+    },
+    "vanshb03": {
+     "errors": 0,
+     "jobs": 1,
+     "matches": 0,
+     "newest": "2026-12-29",
+     "ok": 1,
+     "postings": 3174,
+     "seconds": 0.08
+    },
+    "workday": {
+     "errors": 21,
+     "jobs": 40,
+     "matches": 0,
+     "newest": "2026-12-30",
+     "ok": 19,
+     "postings": 1618,
+     "seconds": 159.95
+    }
+   },
+   "runner": "actions",
+   "seconds": 35.6
   }
  ],
  "version": 1,
